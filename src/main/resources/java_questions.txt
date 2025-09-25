@@ -1,0 +1,10 @@
+Java dasturlash tili qaysi kompaniya tomonidan yaratilgan?;Microsoft;Sun Microsystems;Google;IBM;b
+Java-da asosiy dastur bajarilishi qaysi metoddan boshlanadi?;start();main();run();init();b
+Java-da o‘zgaruvchilarni saqlash uchun qaysi kalit so‘z ishlatiladi?;class;int;void;public;b
+Java-da ArrayList qaysi paketda joylashgan?;java.io;java.sql;java.util;java.net;c
+Java-da "==" operatori nima qiladi?;Obyektlarni solishtiradi;Qiymatlarni solishtiradi;Klass yaratadi;Hech narsa;b
+Java-da `final` kalit so‘zi nima uchun ishlatiladi?;Klassni meros qilishni cheklash;Metodni qayta yozishni cheklash;O‘zgaruvchini o‘zgarmas qilish;Barchasi to‘g‘ri;d
+Java-da Exception handling uchun qaysi blok ishlatiladi?;if;try-catch;switch;loop;b
+Java-da Thread yaratishning usullari qaysilar?;Thread klassidan meros olish;Runnable interfeysini implement qilish;Ikkalasi ham;Hech biri;c
+Java-da interfeysda metodlar qanday bo‘ladi?;default public abstract;private static;protected;hech qanday;a
+Java-da Stream API nima uchun ishlatiladi?;Ma’lumotlarni oqim orqali qayta ishlash;Thread yaratish;Logging qilish;Faylni o‘qish;a
